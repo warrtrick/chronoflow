@@ -2,9 +2,12 @@
 name = "chronoflow"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["SQLAlchemy>=2.0,<3", "psycopg[binary]>=3.2,<4", "fastapi>=0.115,<1", "uvicorn[standard]>=0.32,<1", "croniter>=5,<6", "PyYAML>=6,<7"]
+dependencies = ["SQLAlchemy>=2.0,<3", "psycopg[binary]==3.2.13", "fastapi>=0.115,<1", "uvicorn[standard]>=0.32,<1", "croniter>=5,<6", "PyYAML>=6,<7"]
 [project.optional-dependencies]
 test = ["pytest>=8,<9"]
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["chronoflow*"]
